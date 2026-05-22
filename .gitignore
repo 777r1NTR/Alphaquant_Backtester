@@ -1,0 +1,28 @@
+# Data files (large, potentially licensed — source your own)
+data/*.csv
+YM_Hourly_*.csv
+
+# Generated results
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+

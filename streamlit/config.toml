@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#10b981"        # Green accent
+backgroundColor = "#0f172a"     # Dark navy background
+secondaryBackgroundColor = "#1e293b"  # Slightly lighter panels
+textColor = "#f1f5f9"          # Light text
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
